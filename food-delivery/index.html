@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FoodieExpress - Food Delivery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav id="navbar">
+    <div class="logo">🍴 FoodieExpress</div>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#menu">Menu</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="menu-toggle" id="menu-toggle">☰</div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <h1>Delicious Food Delivered Fast</h1>
+    <p>Order your favorite meals and get them delivered to your doorstep.</p>
+    <button class="btn" id="orderBtn">Order Now</button>
+  </section>
+
+  <!-- Menu Section -->
+  <section id="menu">
+    <h2>Our Menu</h2>
+    <div class="menu-items">
+      <div class="card">
+        <h3>Pizza</h3>
+        <p>Cheesy and delicious pizza with fresh toppings.</p>
+      </div>
+      <div class="card">
+        <h3>Burgers</h3>
+        <p>Juicy burgers with crispy fries on the side.</p>
+      </div>
+      <div class="card">
+        <h3>Pasta</h3>
+        <p>Italian-style pasta made with love.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about">
+    <h2>About Us</h2>
+    <p>FoodieExpress brings you hot and fresh meals in minutes. We partner with the best restaurants in town.</p>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <p>Email: support@foodieexpress.com</p>
+    <p>Phone: +91 9876543210</p>
+  </section>
+
+  <!-- Popup Order Form -->
+  <div class="popup" id="popupForm">
+    <div class="popup-content">
+      <span class="close" id="closeBtn">&times;</span>
+      <h2>Place Your Order</h2>
+      <form>
+        <input type="text" placeholder="Your Name" required>
+        <input type="text" placeholder="Address" required>
+        <input type="text" placeholder="Food Item" required>
+        <input type="number" placeholder="Quantity" required>
+        <button type="submit" class="btn">Submit Order</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
